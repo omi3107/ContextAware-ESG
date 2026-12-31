@@ -1,0 +1,17 @@
+# Specs and tickets (local only)
+.scratch/
+
+# API keys (ADR 0001)
+.env
+
+# Filings, stores, logs, Pairs and labels (ADR 0001)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/

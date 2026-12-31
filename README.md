@@ -23,7 +23,7 @@ The research considers four primary comparison scenarios:
 
 1. **Different Companies – Different Industries:** Comparing ESG figures between companies from different industries.
 2. **Different Companies – Same Industry:** Comparing ESG figures between companies in the same industry.
-3. **Same Company – Different Frameworks:** Comparing disclosures under frameworks such as GRI, ISSB, ESRS, and BRSR.
+3. **Same Company – Different Frameworks:** Comparing disclosures under frameworks such as GRI, ISSB, ESRS, and BRSR. *(Future work: the current pilot covers BRSR only, with the GHG Protocol for emission definitions.)*
 4. **Same Company – Different Years:** Examining changes in ESG figures and disclosures over time.
 
 ## Core Research Principle
