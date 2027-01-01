@@ -4,7 +4,7 @@ Updated by each build session when it finishes work. Decisions live in [DECISION
 
 | Spec | What it delivers | Status | PR | Checked by |
 |---|---|---|---|---|
-| 1. Filings to Facts | XBRL filings to a checked, traceable Fact store | Built, awaiting review | - | - |
+| 1. Filings to Facts | XBRL filings to a checked, traceable Fact store | Done | [PR 1](https://github.com/omi3107/ContextAware-ESG/pull/1) | Main session: 122 tests, ruff, code read, known values compared with raw XBRL |
 | 2. Context from PDFs | Coverage, method, baseline and definition, with quotes | Not started | - | - |
 | 3. Pairs and annotation | Sampled Pairs, blind sheets, agreement, Gold import | Not started | - | - |
 | 4. Gate and evaluation | Verdicts, baseline systems, scoring, findings report | Not started | - | - |
