@@ -1,0 +1,3 @@
+# Hashes of these files are checked, so git must not change line endings
+tests/data/invented/* text eol=lf
+manifest/* text eol=lf

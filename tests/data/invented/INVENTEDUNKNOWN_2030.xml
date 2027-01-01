@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- INVENTED TEST DATA: this company and all its numbers are made up. -->
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:Non-SI="http://www.xbrl.org/2009/utr" xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+ xmlns:in-capmkt="https://www.sebi.gov.in/xbrl/2031-01-01/in-capmkt"
+ xmlns:in-capmkt-types="https://www.sebi.gov.in/xbrl/2031-01-01/in-capmkt-types">
+<xbrli:context id="DCYMain"><xbrli:entity><xbrli:identifier scheme="invented">INVENTED-INVENTEDUNKNOWN</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2029-04-01</xbrli:startDate><xbrli:endDate>2030-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:context id="DPYMain"><xbrli:entity><xbrli:identifier scheme="invented">INVENTED-INVENTEDUNKNOWN</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2028-04-01</xbrli:startDate><xbrli:endDate>2029-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:context id="D_ProductServiceSold1"><xbrli:entity><xbrli:identifier scheme="invented">INVENTED-INVENTEDUNKNOWN</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2029-04-01</xbrli:startDate><xbrli:endDate>2030-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:context id="D_ProductServiceSold2"><xbrli:entity><xbrli:identifier scheme="invented">INVENTED-INVENTEDUNKNOWN</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2029-04-01</xbrli:startDate><xbrli:endDate>2030-03-31</xbrli:endDate></xbrli:period></xbrli:context>
+<xbrli:unit id="Gigajoule"><xbrli:measure>Non-SI:GJ</xbrli:measure></xbrli:unit>
+<xbrli:unit id="GigajoulePerINR"><xbrli:divide><xbrli:unitNumerator><xbrli:measure>Non-SI:GJ</xbrli:measure></xbrli:unitNumerator><xbrli:unitDenominator><xbrli:measure>iso4217:INR</xbrli:measure></xbrli:unitDenominator></xbrli:divide></xbrli:unit>
+<xbrli:unit id="INR"><xbrli:measure>iso4217:INR</xbrli:measure></xbrli:unit>
+<xbrli:unit id="Kiloliters"><xbrli:measure>in-capmkt-types:kl</xbrli:measure></xbrli:unit>
+<xbrli:unit id="KilolitersPerINR"><xbrli:divide><xbrli:unitNumerator><xbrli:measure>in-capmkt-types:kl</xbrli:measure></xbrli:unitNumerator><xbrli:unitDenominator><xbrli:measure>iso4217:INR</xbrli:measure></xbrli:unitDenominator></xbrli:divide></xbrli:unit>
+<xbrli:unit id="Tonne"><xbrli:measure>Non-SI:t</xbrli:measure></xbrli:unit>
+<xbrli:unit id="pure"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit>
+<xbrli:unit id="tCO2e"><xbrli:measure>Non-SI:tCO2e</xbrli:measure></xbrli:unit>
+<xbrli:unit id="tCO2ePerINR"><xbrli:divide><xbrli:unitNumerator><xbrli:measure>Non-SI:tCO2e</xbrli:measure></xbrli:unitNumerator><xbrli:unitDenominator><xbrli:measure>iso4217:INR</xbrli:measure></xbrli:unitDenominator></xbrli:divide></xbrli:unit>
+<in-capmkt:ReportingBoundary contextRef="DCYMain">Standalone basis</in-capmkt:ReportingBoundary>
+<in-capmkt:TotalEnergyConsumedFromRenewableSources contextRef="DCYMain" unitRef="Gigajoule" decimals="INF">400</in-capmkt:TotalEnergyConsumedFromRenewableSources>
+<in-capmkt:TotalEnergyConsumedFromRenewableSources contextRef="DPYMain" unitRef="Gigajoule" decimals="INF">300</in-capmkt:TotalEnergyConsumedFromRenewableSources>
+<in-capmkt:TotalEnergyConsumedFromNonRenewableSources contextRef="DCYMain" unitRef="Gigajoule" decimals="INF">600</in-capmkt:TotalEnergyConsumedFromNonRenewableSources>
+<in-capmkt:TotalEnergyConsumedFromNonRenewableSources contextRef="DPYMain" unitRef="Gigajoule" decimals="INF">600</in-capmkt:TotalEnergyConsumedFromNonRenewableSources>
+<in-capmkt:TotalEnergyConsumedFromRenewableAndNonRenewableSources contextRef="DCYMain" unitRef="Gigajoule" decimals="INF">1000</in-capmkt:TotalEnergyConsumedFromRenewableAndNonRenewableSources>
+<in-capmkt:TotalEnergyConsumedFromRenewableAndNonRenewableSources contextRef="DPYMain" unitRef="Gigajoule" decimals="INF">900</in-capmkt:TotalEnergyConsumedFromRenewableAndNonRenewableSources>
+<in-capmkt:EnergyIntensityPerRupeeOfTurnover contextRef="DCYMain" unitRef="GigajoulePerINR" decimals="INF">0.0000000500</in-capmkt:EnergyIntensityPerRupeeOfTurnover>
+<in-capmkt:EnergyIntensityPerRupeeOfTurnover contextRef="DPYMain" unitRef="GigajoulePerINR" decimals="INF">0.0000000500</in-capmkt:EnergyIntensityPerRupeeOfTurnover>
+<in-capmkt:TotalVolumeOfWaterWithdrawal contextRef="DCYMain" unitRef="Kiloliters" decimals="INF">5000</in-capmkt:TotalVolumeOfWaterWithdrawal>
+<in-capmkt:TotalVolumeOfWaterWithdrawal contextRef="DPYMain" unitRef="Kiloliters" decimals="INF">4500</in-capmkt:TotalVolumeOfWaterWithdrawal>
+<in-capmkt:TotalVolumeOfWaterConsumption contextRef="DCYMain" unitRef="Kiloliters" decimals="INF">4000</in-capmkt:TotalVolumeOfWaterConsumption>
+<in-capmkt:TotalVolumeOfWaterConsumption contextRef="DPYMain" unitRef="Kiloliters" decimals="INF">3600</in-capmkt:TotalVolumeOfWaterConsumption>
+<in-capmkt:WaterIntensityPerRupeeOfTurnover contextRef="DCYMain" unitRef="KilolitersPerINR" decimals="INF">0.0000002000</in-capmkt:WaterIntensityPerRupeeOfTurnover>
+<in-capmkt:WaterIntensityPerRupeeOfTurnover contextRef="DPYMain" unitRef="KilolitersPerINR" decimals="INF">0.0000002000</in-capmkt:WaterIntensityPerRupeeOfTurnover>
+<in-capmkt:TotalScope1Emissions contextRef="DCYMain" unitRef="tCO2e" decimals="INF">120</in-capmkt:TotalScope1Emissions>
+<in-capmkt:TotalScope1Emissions contextRef="DPYMain" unitRef="tCO2e" decimals="INF">110</in-capmkt:TotalScope1Emissions>
+<in-capmkt:TotalScope2Emissions contextRef="DCYMain" unitRef="tCO2e" decimals="INF">80</in-capmkt:TotalScope2Emissions>
+<in-capmkt:TotalScope2Emissions contextRef="DPYMain" unitRef="tCO2e" decimals="INF">70</in-capmkt:TotalScope2Emissions>
+<in-capmkt:TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover contextRef="DCYMain" unitRef="tCO2ePerINR" decimals="INF">0.0000000100</in-capmkt:TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover>
+<in-capmkt:TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover contextRef="DPYMain" unitRef="tCO2ePerINR" decimals="INF">0.0000000100</in-capmkt:TotalScope1AndScope2EmissionsIntensityPerRupeeOfTurnover>
+<in-capmkt:PlasticWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">1.5</in-capmkt:PlasticWaste>
+<in-capmkt:PlasticWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">1.0</in-capmkt:PlasticWaste>
+<in-capmkt:EWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">2.5</in-capmkt:EWaste>
+<in-capmkt:EWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">2.0</in-capmkt:EWaste>
+<in-capmkt:BioMedicalWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">0</in-capmkt:BioMedicalWaste>
+<in-capmkt:BioMedicalWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">0</in-capmkt:BioMedicalWaste>
+<in-capmkt:ConstructionAndDemolitionWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">10</in-capmkt:ConstructionAndDemolitionWaste>
+<in-capmkt:ConstructionAndDemolitionWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">9</in-capmkt:ConstructionAndDemolitionWaste>
+<in-capmkt:BatteryWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">1</in-capmkt:BatteryWaste>
+<in-capmkt:BatteryWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">1</in-capmkt:BatteryWaste>
+<in-capmkt:RadioactiveWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">0</in-capmkt:RadioactiveWaste>
+<in-capmkt:RadioactiveWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">0</in-capmkt:RadioactiveWaste>
+<in-capmkt:OtherHazardousWaste contextRef="DCYMain" unitRef="Tonne" decimals="INF">5</in-capmkt:OtherHazardousWaste>
+<in-capmkt:OtherHazardousWaste contextRef="DPYMain" unitRef="Tonne" decimals="INF">5</in-capmkt:OtherHazardousWaste>
+<in-capmkt:OtherNonHazardousWasteGenerated contextRef="DCYMain" unitRef="Tonne" decimals="INF">30</in-capmkt:OtherNonHazardousWasteGenerated>
+<in-capmkt:OtherNonHazardousWasteGenerated contextRef="DPYMain" unitRef="Tonne" decimals="INF">32</in-capmkt:OtherNonHazardousWasteGenerated>
+<in-capmkt:TotalWasteGenerated contextRef="DCYMain" unitRef="Tonne" decimals="INF">50</in-capmkt:TotalWasteGenerated>
+<in-capmkt:TotalWasteGenerated contextRef="DPYMain" unitRef="Tonne" decimals="INF">50</in-capmkt:TotalWasteGenerated>
+<in-capmkt:Turnover contextRef="DCYMain" unitRef="INR" decimals="INF">20000000000</in-capmkt:Turnover>
+<in-capmkt:RevenueFromOperations contextRef="DCYMain" unitRef="INR" decimals="INF">20000000000</in-capmkt:RevenueFromOperations>
+<in-capmkt:RevenueFromOperations contextRef="DPYMain" unitRef="INR" decimals="INF">18000000000</in-capmkt:RevenueFromOperations>
+<in-capmkt:NICCodeOfProductOrServiceSoldByTheEntity contextRef="D_ProductServiceSold1">9999</in-capmkt:NICCodeOfProductOrServiceSoldByTheEntity>
+<in-capmkt:PercentageOfTotalTurnoverForProductOrServiceSold contextRef="D_ProductServiceSold1" unitRef="pure" decimals="INF">0.7</in-capmkt:PercentageOfTotalTurnoverForProductOrServiceSold>
+<in-capmkt:NICCodeOfProductOrServiceSoldByTheEntity contextRef="D_ProductServiceSold2">1111</in-capmkt:NICCodeOfProductOrServiceSoldByTheEntity>
+<in-capmkt:PercentageOfTotalTurnoverForProductOrServiceSold contextRef="D_ProductServiceSold2" unitRef="pure" decimals="INF">0.3</in-capmkt:PercentageOfTotalTurnoverForProductOrServiceSold>
+
+</xbrli:xbrl>

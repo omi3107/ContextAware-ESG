@@ -45,6 +45,25 @@ The current research focuses on environmental indicators, including:
 
 Social and Governance dimensions are part of the broader research context but are outside the current evaluation scope.
 
+## How to Run
+
+Needs [uv](https://docs.astral.sh/uv/), which installs Python 3.12 by itself. Filings are not in this repository: the manifest lists their sources and hashes ([ADR 0001](docs/adr/0001-no-filings-or-labels-in-public-repo.md)).
+
+```
+uv sync
+uv run contextaware-esg download
+uv run contextaware-esg build
+uv run contextaware-esg facts --company INFY --indicator scope1 --view latest_restated
+uv run contextaware-esg history "INFY|scope1|2023-04-01|2024-03-31"
+uv run pytest
+```
+
+- `download` fetches the 40 pilot filings from NSE, skips files you already have and checks every hash.
+- `build` writes the Fact store, an audit log per run and a summary of problems to `data/build/`.
+- `facts` lists Facts as first reported (`as_reported`) or from the newest filing (`latest_restated`).
+- `history` shows every logged step behind one Fact.
+- The tests use invented filings. The check on the real filings is skipped until they are downloaded.
+
 ## Expected Outcome
 
 The research aims to develop a system that can assess ESG figure comparability and provide:
