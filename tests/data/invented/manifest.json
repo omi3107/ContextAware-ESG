@@ -1,0 +1,70 @@
+{
+  "filings": [
+    {
+      "id": "INVENTED2022_2022",
+      "company": "INVENTED2022",
+      "company_name": "INVENTED2022 (invented)",
+      "period_start": "2021-04-01",
+      "period_end": "2022-03-31",
+      "source_url": "https://invented.example/INVENTED2022_2022.xml",
+      "sha256": "6f54d25225c8471fd34fb838b02570d5a1e437ce459584e0b5c95e191bc08321",
+      "submission_date": "2022-07-01",
+      "revision_date": null
+    },
+    {
+      "id": "INVENTED2023_2023",
+      "company": "INVENTED2023",
+      "company_name": "INVENTED2023 (invented)",
+      "period_start": "2022-04-01",
+      "period_end": "2023-03-31",
+      "source_url": "https://invented.example/INVENTED2023_2023.xml",
+      "sha256": "7ca8ec529167c6a3850366c8caa431f86fdd488c602751e59bf1e150a15673ea",
+      "submission_date": "2023-07-01",
+      "revision_date": null
+    },
+    {
+      "id": "INVENTED2024_2024",
+      "company": "INVENTED2024",
+      "company_name": "INVENTED2024 (invented)",
+      "period_start": "2023-04-01",
+      "period_end": "2024-03-31",
+      "source_url": "https://invented.example/INVENTED2024_2024.xml",
+      "sha256": "525ac24d41932e477c894a9284f2c92c81a859b95cd6d49e5a3bcc1d835a9cdd",
+      "submission_date": "2024-07-01",
+      "revision_date": null
+    },
+    {
+      "id": "INVENTED2025_2025",
+      "company": "INVENTED2025",
+      "company_name": "INVENTED2025 (invented)",
+      "period_start": "2024-04-01",
+      "period_end": "2025-03-31",
+      "source_url": "https://invented.example/INVENTED2025_2025.xml",
+      "sha256": "94b38632fde02fbe90518815852e0a24d17e0ecf85eac8994b7ceee5d238b6a8",
+      "submission_date": "2025-07-01",
+      "revision_date": null
+    },
+    {
+      "id": "INVENTED2026_2026",
+      "company": "INVENTED2026",
+      "company_name": "INVENTED2026 (invented)",
+      "period_start": "2025-04-01",
+      "period_end": "2026-03-31",
+      "source_url": "https://invented.example/INVENTED2026_2026.xml",
+      "sha256": "20fdc1aa4cfa53a61d17b921efdd10efbf06e59abb09a8db179caf66a96756d1",
+      "submission_date": "2026-07-01",
+      "revision_date": null
+    },
+    {
+      "id": "INVENTEDUNKNOWN_2030",
+      "company": "INVENTEDUNKNOWN",
+      "company_name": "INVENTEDUNKNOWN (invented)",
+      "period_start": "2029-04-01",
+      "period_end": "2030-03-31",
+      "source_url": "https://invented.example/INVENTEDUNKNOWN_2030.xml",
+      "sha256": "d2d892e33300412b064d102c27aac7746bc13d453c2e64e2d5a67c6a32e361f7",
+      "submission_date": "2030-07-01",
+      "revision_date": null
+    }
+  ]
+}

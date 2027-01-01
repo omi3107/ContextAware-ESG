@@ -6,6 +6,8 @@
 
 # Filings, stores, logs, Pairs and labels (ADR 0001)
 data/
+# except the invented test filings
+!/tests/data/
 
 # Python
 .venv/

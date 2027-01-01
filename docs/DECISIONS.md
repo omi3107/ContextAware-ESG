@@ -129,6 +129,28 @@ Sources: [Groq limits](https://console.groq.com/docs/rate-limits), [Groq data](h
 | Intensity denominator | Agreed | `RevenueFromOperations` when filed, else `Turnover`. Its scale is checked, because 6 of 28 filings print crore amounts as `INR` |
 | Specs and tickets | Agreed | Local only: `.scratch/` is git-ignored |
 
+## Spec 1 build (2027-01-01)
+**Default** = chosen by the build so work can go on, easy to change, the team should confirm it.
+
+| Item | Status | Decision |
+|---|---|---|
+| `MtCO2e` in the XBRL Units Registry | Fact (checked 2027-01-01) | Entry u00313: "Million metric tonnes of CO2 equivalent" ([registry](https://www.xbrl.org/utr/utr.xml)). So a filer printing metric tonnes under it makes a Label error, stored as a failed `unit_label` check |
+| Filings with `MtCO2e` | Fact (40 filings) | 14 use it as the unit label. CRISIL 2023 also writes it in the unit text field, so 15 needed a decision. All are resolved |
+| One odd row in a table without units | Default | Exception to "Conflict -> `UNIT_CHECK_FAILED`": if the rows add up to their total, and leaving out any row above zero breaks the sum, they share one unit and only the total's evidence counts. What was set aside is logged. Needed for 9 Infosys FY21-22 waste values, where radioactive waste went from 0.008 to 3.62 |
+| When a stated unit can be doubted | Default | Only if another filing prints the same number for that period under another stated unit, or the rebuilt intensity fits only another scale. A different number is a Restatement or a jump |
+| Scale words in emission unit text | Default | Read only at the start ("Million tonnes"). Anywhere else ("tonnes, in million") the text decides nothing, and the other Scope's unit text may not decide it either. For intensities, the words after "per" or "/" give the money scale |
+| Totals against parts | Default | Equal after rounding, or within 0.5% as for intensities. Needed for NTPC FY22-23 energy, about 277 TJ (under 0.01%) off in both years, and Hindalco FY22-23 energy, 0.02 GJ off. The difference is logged |
+| Money scale without another year | Default | A printed amount that would pass 10^14 rupees if it were in lakh must be in rupees. Decides 79 values. Otherwise other years decide, within 3 times |
+| Believable yearly change for scales | Default | Within 10 times, and only one scale may fit |
+| Flags | Default | Yearly jump: more than 2 times either way (`--jump-limit`). Peer size: more than 10,000 times from the median of at least 3 other companies |
+| Intensity rounded away to zero | Default | Status `disclosed`, `rounded_away` set, no standard value and no Unknown reason. **Open:** the agreed list has no code for this; Spec 4 needs one or must read `rounded_away` |
+| Views and Corrections | Default | Views return values as printed. A Correction is stored beside the value and never replaces it |
+| Water intensity | Default | Rebuilt from water consumption, not withdrawal |
+| Unknown taxonomy, missing or changed file | Default | `NOT_FOUND` for each Indicator, with the cause in the log. Damaged XML is `PARSE_FAILED`, a wrong period `ROW_OR_YEAR_MISMATCH` |
+| Same field printed twice with different values | Default | `SOURCES_CONFLICT`, no value chosen |
+| `make-manifest` command | Default | Added so the manifest can be rebuilt from NSE's listing |
+| Test files | Default | `.gitignore` lets through `tests/data/` only (invented filings); `.gitattributes` keeps their line endings, because hashes are checked |
+
 ## PDFs checked for Spec 2 (2027-01-01)
 - 34 of the 40 filings have a PDF on NSE that downloads, and all 34 contain readable text (no OCR needed on this evidence; table quality not checked).
 - No PDF listed on NSE: CRISIL 2022, Infosys FY22-23, Tata Steel FY22-23. Link listed but broken (HTTP 404, tried twice): Hindalco, NTPC and Sun Pharma FY25-26.
@@ -186,5 +208,5 @@ Every output states what happened, why, and the cited evidence, and can be audit
 
 ## To verify
 - Section B targets: text blocks exist in the Infosys FY25-26 XBRL; check whether they are usable as structured targets
-- What changed in the BRSR format/XBRL taxonomy for FY23-24
-- What the taxonomy itself defines `MtCO2e` as; whether the Tata Steel PJ/GJ error appears in its PDF (its XBRL energy values look right)
+- What changed in the BRSR format/XBRL taxonomy for FY23-24. Seen in the files: units moved from `pure` plus text fields to real unit labels, `RevenueFromOperations` was added, and the energy total and GHG intensity tags were renamed. Not checked against SEBI's own notes
+- Whether the Tata Steel PJ/GJ error appears in its PDF (its XBRL energy values look right)
